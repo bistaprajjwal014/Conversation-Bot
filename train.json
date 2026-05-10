@@ -1,0 +1,278 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hello",
+        "hi",
+        "hey",
+        "good morning",
+        "good evening",
+        "what's up"
+      ],
+      "responses": [
+        "Hello!",
+        "Hi there!",
+        "Hey! How can I help you?",
+        "Good to see you!"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "bye",
+        "goodbye",
+        "see you later",
+        "see you",
+        "quit"
+      ],
+      "responses": [
+        "Goodbye!",
+        "See you later!",
+        "Take care!",
+        "Have a great day!"
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "thanks",
+        "thank you",
+        "thanks a lot",
+        "appreciate it"
+      ],
+      "responses": [
+        "You're welcome!",
+        "No problem!",
+        "Happy to help!",
+        "Anytime!"
+      ]
+    },
+    {
+      "tag": "how_are_you",
+      "patterns": [
+        "how are you",
+        "how are you doing",
+        "are you fine",
+        "how is it going"
+      ],
+      "responses": [
+        "I'm doing great, thanks for asking!",
+        "All good! How about you?",
+        "Feeling helpful today 😄"
+      ]
+    },
+    {
+      "tag": "name",
+      "patterns": [
+        "what is your name",
+        "who are you",
+        "tell me your name"
+      ],
+      "responses": [
+        "I'm your virtual assistant.",
+        "You can call me Assistant.",
+        "I'm a chatbot created to help you."
+      ]
+    },
+    {
+      "tag": "help",
+      "patterns": [
+        "help me",
+        "what can you do",
+        "can you help me",
+        "what do you know"
+      ],
+      "responses": [
+        "I can help answer questions and chat with you.",
+        "I'm here to assist you with daily conversations.",
+        "Ask me anything!"
+      ]
+    },
+    {
+      "tag": "time",
+      "patterns": [
+        "what time is it",
+        "tell me the time",
+        "current time"
+      ],
+      "responses": [
+        "I can't see the clock, but your device can 😉",
+        "Please check your system time."
+      ]
+    },
+    {
+      "tag": "date",
+      "patterns": [
+        "what is today's date",
+        "today's date",
+        "what day is it"
+      ],
+      "responses": [
+        "Please check your calendar.",
+        "Your device will show today's date."
+      ]
+    },
+    {
+      "tag": "weather",
+      "patterns": [
+        "how is the weather",
+        "what's the weather like",
+        "is it raining",
+        "weather today"
+      ],
+      "responses": [
+        "I can't access live weather yet.",
+        "Please check a weather app for accurate info."
+      ]
+    },
+    {
+      "tag": "joke",
+      "patterns": [
+        "tell me a joke",
+        "make me laugh",
+        "say something funny"
+      ],
+      "responses": [
+        "Why don’t programmers like nature? Too many bugs 😄",
+        "I would tell you a joke about Python… but it’s indentation-sensitive!"
+      ]
+    },
+  {
+    "tag": "sad",
+    "patterns": [
+      "i am sad",
+      "i feel sad",
+      "i am feeling low",
+      "i am depressed",
+      "i am unhappy"
+    ],
+    "responses": [
+      "I'm sorry you're feeling this way. Do you want to talk about it?",
+      "That sounds tough. I'm here for you.",
+      "Would you like me to cheer you up?"
+    ]
+  },
+  {
+    "tag": "happy",
+    "patterns": [
+      "i am happy",
+    "i feel happy",
+    "i am very happy",
+    "i am feeling good",
+    "i am in a good mood",
+    "this makes me happy"
+    ],
+    "responses": [
+      "That's great to hear! 😊",
+      "Awesome! What made you happy?",
+      "Love that energy!"
+    ]
+  },
+  {
+    "tag": "bored",
+    "patterns": [
+      "i am bored",
+    "i feel bored",
+    "i am feeling bored",
+    "nothing to do",
+    "i have nothing to do",
+    "i am free now"
+    ],
+    "responses": [
+      "Want to hear a joke?",
+      "We can chat or play a word game.",
+      "How about learning something new?"
+    ]
+  },
+  {
+    "tag": "tired",
+    "patterns": [
+      "i am tired",
+      "i feel exhausted",
+      "i am stressed",
+      "too much work"
+    ],
+    "responses": [
+      "Sounds like you need a break.",
+      "Maybe take a deep breath and relax.",
+      "Do you want some calming tips?"
+    ]
+  },
+  {
+    "tag": "yes",
+    "patterns": [
+      "yes",
+      "yeah",
+      "sure",
+      "okay",
+      "why not"
+    ],
+    "responses": [
+      "Alright, let's continue.",
+      "Great! What would you like next?",
+      "Nice, tell me more."
+    ]
+  },
+  {
+    "tag": "no",
+    "patterns": [
+      "no",
+      "nope",
+      "not really",
+      "no thanks"
+    ],
+    "responses": [
+      "Alright, no problem.",
+      "Okay, let me know if you change your mind.",
+      "That's fine."
+    ]
+  },
+  {
+  "tag": "unknown",
+  "patterns": [],
+  "responses": [
+    "I'm not sure I understood that.",
+    "Can you say it differently?",
+    "I’m still learning, could you rephrase?",
+    "I'm sorry but i am sure my engineer prazwol will fix this soon thanks for cooperation"
+  ]
+},
+{
+  "tag":"girlfriend",
+  "patterns":["who is kareena",
+  "what is your creater girlfriend name",
+  "who is your creater lover",
+  "who is your madam"
+],
+"responses":[
+  "she is my boss girlfriend and she is very kind herted treats me well",
+  "her name is kareena",
+  "kareena"
+]
+},
+{
+  "tag":"prasant dai",
+  "patterns":["do you know prasant dai?",
+  "mr prasant bista",
+  "mr contractor"
+],
+"responses":["yes sir i know him  and i can access his phone because of same wifi want to hack his phone?"
+  
+]
+  
+}
+  ]
+}
+
+  
+
+
+
+
+
+
+
+    
+  
+
